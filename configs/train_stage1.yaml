@@ -1,0 +1,24 @@
+train:
+  stage: 1
+  batch_size: 16
+  accumulation_steps: 1
+  epochs: 50
+  lr: 1.0e-4
+  early_stop_patience: 5
+  loss:
+    base_loss: huber
+    huber_delta: 1.0
+    use_uncertainty_weighting: false
+    uncertainty_lambda: 0.05
+
+runtime:
+  output_root: outputs
+  experiment_name: stage1_baseline
+  save_config_snapshot: true
+  save_run_metadata: true
+
+logging:
+  log_dirname: logs
+  checkpoint_dirname: checkpoints
+  metrics_dirname: metrics
+  log_level: INFO

@@ -1,0 +1,19 @@
+train:
+  stage: 2
+  batch_size: 8
+  epochs: 30
+  lr: 5.0e-5
+  lambda_cycle: 1.0
+  lambda_anchor: 0.5
+
+runtime:
+  output_root: outputs
+  experiment_name: stage2_cycle_correction
+  save_config_snapshot: true
+  save_run_metadata: true
+
+logging:
+  log_dirname: logs
+  checkpoint_dirname: checkpoints
+  metrics_dirname: metrics
+  log_level: INFO

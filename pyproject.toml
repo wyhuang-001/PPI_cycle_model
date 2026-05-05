@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ppi-cycle-v1"
+version = "0.1.0"
+description = "WT-only plus cycle-consistency model for PPI mutation effect prediction"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.3",
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "pyyaml>=6.0",
+  "tqdm>=4.66"
+]
+
+[project.scripts]
+ppi-cycle-v1 = "ppi_cycle_v1.cli:main"
+ppi-cycle-train-stage1 = "ppi_cycle_v1.cli:main_stage1"
+ppi-cycle-train-stage2 = "ppi_cycle_v1.cli:main_stage2"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

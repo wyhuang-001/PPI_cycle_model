@@ -1,0 +1,6 @@
+model:
+  route: v1
+  hidden_dim: 128
+  seq_dim: 128
+  mutation_dim: 69
+  dropout: 0.1
